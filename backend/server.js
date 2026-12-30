@@ -47,6 +47,9 @@ app.post("/primes", (req, res) => {
     });
 
 });
+app.get("/", (req, res) => {
+    res.send("Prime Number Calculator API is running!");
+});
 
 const PORT = process.env.PORT || 3000;
 
